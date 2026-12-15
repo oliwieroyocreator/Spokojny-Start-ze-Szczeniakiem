@@ -10,7 +10,7 @@ python -m http.server 8000
 Następnie przejdź do http://localhost:8000.
 
 ## Konfiguracja przed publikacją
-1. W `script.js` uzupełnij `BUY_URL` adresem koszyka Naffy, Easycart lub innej platformy. Płatności i dostawa PDF nie są obecnie podłączone.
+1. Przycisk „Kup teraz” prowadzi do koszyka Naffy (`BUY_URL` w `script.js` oraz `href` przycisku w `index.html`).
 2. W `index.html` uzupełnij cenę, dane sprzedawcy, kontakt oraz linki do regulaminu i polityki prywatności.
 3. Potwierdź sposób dostawy pliku i warunki sprzedaży w wybranej platformie.
 4. Nie umieszczaj pełnego pliku PDF w publicznym katalogu strony.
